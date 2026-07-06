@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gist — Party Game</title>
+<style>
+  :root { --ink:#1b1725; --muted:#6b6577; --line:#eee7f0; --accent:#e0517e; --bg:#faf8fb; }
+  @media (prefers-color-scheme: dark){ :root{ --ink:#ecebf2; --muted:#a49dae; --line:#2a2536; --accent:#ff8fb3; --bg:#141018; } }
+  *{box-sizing:border-box}
+  body{ margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif; text-align:center; -webkit-font-smoothing:antialiased; }
+  .wrap{ padding:40px 24px; max-width:440px; }
+  .logo{ width:96px; height:96px; border-radius:24px; margin:0 auto 20px; background:linear-gradient(135deg,#fdba3b,#fb7185); display:flex; align-items:center; justify-content:center; font-size:52px; box-shadow:0 14px 34px -12px rgba(251,113,133,.5); }
+  h1{ font-size:34px; letter-spacing:-.03em; margin:0 0 6px; }
+  .tag{ color:var(--muted); margin:0 0 30px; }
+  .links{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .links a{ text-decoration:none; color:var(--ink); border:1px solid var(--line); padding:11px 20px; border-radius:999px; font-weight:600; }
+  .links a.primary{ background:linear-gradient(135deg,#fdba3b,#fb7185); color:#fff; border:none; }
+  footer{ margin-top:36px; color:var(--muted); font-size:13px; }
+  a{ color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">🎭</div>
+  <h1>Gist</h1>
+  <p class="tag">The party game where one deck gets harder every round. <em>Get the gist.</em></p>
+  <div class="links">
+    <a class="primary" href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+  <footer>© 2026 Andrew Wittmann · <a href="mailto:awittmann.tech@gmail.com">awittmann.tech@gmail.com</a></footer>
+</div>
+</body>
+</html>

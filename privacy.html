@@ -42,7 +42,7 @@
     <li>All-time stats and scores</li>
     <li>App settings and preferences</li>
   </ul>
-  <p>This data is kept locally using Apple's standard on-device storage (SwiftData, UserDefaults, and the device Keychain). <strong>None of it is uploaded, synced to a server, or shared by the app.</strong> There is no cloud account, no backup service run by us, and no way for us to see your data.</p>
+  <p>This data is kept locally using Apple's standard on-device storage (SwiftData and UserDefaults). <strong>None of it is uploaded, synced to a server, or shared by the app.</strong> There is no cloud account, no backup service run by us, and no way for us to see your data.</p>
 
   <h2>What Gist does NOT do</h2>
   <ul>
@@ -55,32 +55,20 @@
   </ul>
 
   <h2>Optional AI deck generation</h2>
-  <p>Gist can optionally generate new decks for you. There are two paths, and both are optional.</p>
-
-  <h3>1. On-device generation (Apple Foundation Models)</h3>
-  <p>On supported devices, Gist can generate decks using Apple's on-device Foundation Models. This runs <strong>entirely on your iPhone</strong>. No deck theme or generated content leaves your device.</p>
-
-  <h3>2. Optional Claude (Anthropic) generation — "bring your own key"</h3>
-  <p>Gist also supports generating decks with Claude, Anthropic's AI, using <strong>your own Anthropic API key</strong>. This path is entirely opt-in and only involves the network in one specific case:</p>
-  <ul>
-    <li><strong>When it happens:</strong> Only if you (a) add your own Anthropic API key in Settings, <strong>and</strong> (b) choose to generate a deck with Claude.</li>
-    <li><strong>What is sent:</strong> Only the short deck-theme text you type (for example, "90s one-hit wonders"). That theme is sent over standard HTTPS to Anthropic's API to generate cards. No personal data is sent.</li>
-    <li><strong>Your key, your account:</strong> The API key is yours. It is stored <strong>only in your device's Keychain</strong> and is never shared with us. Any usage is billed to your own Anthropic account.</li>
-    <li><strong>Whose policy applies:</strong> When you use this path, your request is handled by Anthropic and is governed by Anthropic's own privacy policy: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a></li>
-  </ul>
-  <p>If you never add an Anthropic API key, this path is never used and nothing is ever sent to Anthropic.</p>
+  <p>Gist can optionally generate new decks for you, and it does so <strong>entirely on your device</strong>.</p>
+  <p>On supported devices, Gist generates decks using Apple's on-device Foundation Models. This runs <strong>entirely on your iPhone</strong> — no deck theme or generated content leaves your device. On devices without Apple Intelligence, Gist falls back to a bundled, on-device card corpus. Either way, nothing you type or generate is sent over the network. Gist makes no third-party AI or network requests of any kind.</p>
 
   <h2>Children's privacy</h2>
   <p>Gist is a general-audience party game. It does not collect personal data from anyone, including children. Because no data is collected, there is no personal information about children (or anyone) for us to access, use, or disclose.</p>
 
   <h2>Security</h2>
-  <p>Gist uses only standard HTTPS provided by the operating system for the optional Anthropic request described above. The app does not implement any custom or proprietary encryption.</p>
+  <p>Gist makes no network requests, so none of your data is transmitted anywhere. The app does not implement any custom or proprietary encryption.</p>
 
   <h2>How to delete your data</h2>
   <p>Because your data lives only on your device, you are always in control of it:</p>
   <ul>
     <li><strong>In-app controls:</strong> Use Gist's built-in controls to delete individual cards and decks, or to delete all generated decks, from within the app.</li>
-    <li><strong>Delete the app:</strong> Deleting Gist from your iPhone removes all of its locally stored data, including any saved Anthropic API key in the Keychain.</li>
+    <li><strong>Delete the app:</strong> Deleting Gist from your iPhone removes all of its locally stored data.</li>
   </ul>
 
   <h2>Changes to this policy</h2>
